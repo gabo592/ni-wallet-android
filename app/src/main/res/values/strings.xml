@@ -1,3 +1,11 @@
 <resources>
-    <string name="app_name">niwallet</string>
+    <string name="app_name">NiWallet</string>
+    <string name="welcome_eyebrow">TU DINERO, CON CLARIDAD</string>
+    <string name="welcome_title">Más claridad.\nMejores decisiones.</string>
+    <string name="welcome_description">Un lugar para organizar tus finanzas y avanzar hacia lo que te importa.</string>
+    <string name="feature_movements">Ingresos y gastos</string>
+    <string name="feature_movements_description">Cada movimiento, en su lugar.</string>
+    <string name="feature_goals">Metas de ahorro</string>
+    <string name="feature_goals_description">Paso a paso, más cerca de tus planes.</string>
+    <string name="coming_soon">Estamos preparando tu nueva experiencia financiera.</string>
 </resources>
